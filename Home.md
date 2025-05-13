@@ -1,5 +1,5 @@
 # Welcome to the Froststrap Wiki
-Welcome to the official Froststrap wiki — your go-to source for everything related to the app!
+Welcome to the official Froststrap wiki, your go to place for source and for everything related to the app!
 
 Froststrap is designed to provide a smooth, reliable, and powerful experience for users who want more control, flexibility, and performance from their tools. Whether you're here to learn, troubleshoot, or explore features, this wiki will help you get the most out of Froststrap.
 
