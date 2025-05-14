@@ -118,7 +118,7 @@ FIntRuntimeWorkerStackSize    2147483647
 - These values are much stabler on higher end PC's.
 
 ## Everything on the screen is white or the sky is white
--Remove `FFlagSkyUseRBGEEncoding` to fix this issue. This flag may give white sky in some games that support RBGE Encoding.
+- Remove `FFlagSkyUseRBGEEncoding` to fix this issue. This flag may give white sky in some games that support RBGE Encoding.
 
 ## Game crashing when moving camera fast.
 - Try deleting this:
