@@ -93,7 +93,8 @@ Explanation By Scroom
 
 ## Skybox turns black when moving your camera
 
-```{
+```json
+{
     "FFlagDebugSkyGray": "True",
     "FIntCameraFarZPlane": "600"
 }```
