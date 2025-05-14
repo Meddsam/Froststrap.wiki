@@ -20,12 +20,22 @@
 ```
 
 
-## **Frame Stutters**
-- Removing the `DFIntTimestepArbiterThresholdCFLThou` flag can help reduce minor stutters.
-
-
 ## **Laggy Animations**
-- Setting `DFIntMaxFrameBufferSize` to 4 can help fix laggy movements by other players
+- Set `DFIntTimestepArbiterThresholdCFLThou` to 300 to help reduce minor stutters.
+- if the issue persists then add this fflag
+```json
+{
+"FIntInterpolationMaxDelayMSec": "100"
+}
+```
+
+If you're still experiencing issues, try increasing the value by 15-25 units and test again.
+
+If the problem persists, repeat the process by incrementing the value by 15-25 units each time until the issue is resolved.
+
+
+## **Frame Stutters**
+- Setting `DFIntMaxFrameBufferSize` to 4 can help with frame stutters, if set to under 4 then it will cause laggy animation.
 
 
 ## Lighting Problems
@@ -71,7 +81,9 @@ Network FastFlags can be a problem for some people.
 
 - **DFIntDataSenderRate value can cause issues if it is in the negatives**
 
-- Delete `DFIntNetworkStopProducingPacketsToProcessThresholdMs` and `FStringGetPlayerImageDefaultTimeout`
+- Delete `DFIntNetworkStopProducingPacketsToProcessThresholdMs`
+
+- set `FStringGetPlayerImageDefaultTimeout` to 1 to help load faster
 
 Explanation By Croom
 
