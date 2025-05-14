@@ -1,41 +1,83 @@
-# **Note**
-**These fixes might not always work**
+**This wont always resolve your problems**
 
-### **Gray Avatars**
+
+## **Gray Avatars**
 - This issue is caused by `DFintTextureCompositerActiveJobs` deleting it will help fix the issue
 
 
-### **Blurry Icons/textures**
+## **Blurry Icons/textures**
 - This issue is caused by a bunch of diffrent possible fflags, deleting these will hopefully fix the issue:
 
 ```json
 {
-  "FIntDebugTextureManagerSkipMips": "8",
-  "DFIntTextureQualityOverride": "0",
+  "DFIntMegaReplicatorNetworkQualityProcessorUnit": "10",
   "DFFlagTextureQualityOverrideEnabled": "True",
   "FIntTextureUseACRHundredthPercent": "10000",
-  "FFlagTextureUseACR3": "True"
+  "FFlagTextureUseACR3": "True",
+  "DFIntTextureQualityOverride": "0",
+  "FIntDebugTextureManagerSkipMips": "8"
 }
 ```
 
 
-### **Frame Stutters/Laggy Movements**
-- Removing the `DFIntMaxFrameBufferSize` flag can help reduce minor stutters and laggy movements by other players
+## **Frame Stutters**
+- Removing the `DFIntTimestepArbiterThresholdCFLThou` flag can help reduce minor stutters.
 
 
-### Lighting Problems
+## **Laggy Animations**
+- Setting `DFIntMaxFrameBufferSize` to 4 can help fix laggy movements by other players
+
+
+## Lighting Problems
 - Remove `DFFlagDebugPauseVoxelizer` if the game lighting is too bright or no lighting
 - if it dosent work delete `FIntRenderShadowIntensity` and `FIntRenderShadowmapBias`
+- If you got pixelated lighting remove `FFlagNewLightAttenuation`
 
 
-### Weird meshes
+## Weird meshes
 - Delete any `DFIntCSGLevelOfDetailSwitchingDistance` flags to correct mesh distortion.
 
-
-### Gray Sky
+ 
+## Gray Sky
 - Remove `FFlagDebugSkyGray` to restore the normal sky color.
 
 
-### Loadding Issue
-- Caused by `FStringGetPlayerImageDefaultTimeout` being set too high
+## Black Textures
+- Remove `DFIntRenderClampRoughnessMax` to fix getting weird black textures
 
+## Rainbow Colored UI/Graphics
+- Removing `FFlagDebugDisplayUnthemedInstances` will help resolve the problem
+
+
+## Loadding Issue
+**There are alot of stuff that could be the reason why this happens.**
+
+- **Too much FastFlags in your FFlag list**
+anything over 5kb can be issues for low end PC’s anything over 10kb can be an issue high end PC’s
+
+- **Preloading FastFlags**
+Even though preloading is supposed to help you, it may cause issues with loading times. 
+
+- **MTU/Network Connection FastFlags**
+Network FastFlags can be a problem for some people.
+
+- **DFIntDataSenderRate value can cause issues if it is in the negatives**
+
+- Delete `DFIntNetworkStopProducingPacketsToProcessThresholdMs` and `FStringGetPlayerImageDefaultTimeout`
+
+Explanation By Croom
+
+
+## Capped fps even when you have it uncapped
+If you've set a framerate limit above 60 FPS in Roblox or Froststrap/Bloxstrap but are still capped at 60, here’s what to check:
+
+- Avoid exclusive fullscreen
+If you're using Alt + Enter to go fullscreen, this may enable VSync, locking you to your monitor’s refresh rate. Try switching to windowed fullscreen.
+
+- Laptop users: check power/performance settings
+Ensure you're plugged in. Then, check Windows power settings (search “Choose a power plan” > set to High performance). Also check your device’s control software (e.g. Lenovo Vantage).
+
+- NVIDIA GPU users: check NVIDIA Control Panel
+Open Manage 3D Settings > look for Max Frame Rate and adjust or disable the cap.
+
+Explanation by Croom
