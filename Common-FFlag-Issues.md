@@ -46,7 +46,7 @@ If the problem persists, repeat the process by incrementing the value by 15-25 u
 
 ## Weird meshes
 - Could be caused by a bunch of fflags, delete these to resolve the issue:
-```json
+```
 FIntTerrainArraySliceSize
 DFFlagDebugSkipMeshVoxelizer
 DFIntCSGLevelOfDetailSwitchingDistance
@@ -103,7 +103,7 @@ Explanation By Scroom
 
 ## Crashing in ROBLOX after the v671 update
 - Remove these fastflags.
-```json
+```
 DFIntRuntimeConcurrency    2147483647
 FFlagConvertDefaultObjectsMxBoostToRuntime    True
 FIntRuntimeMaxNumOfConditions    2500
