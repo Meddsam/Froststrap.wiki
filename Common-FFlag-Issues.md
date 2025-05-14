@@ -35,7 +35,15 @@
 
 
 ## Weird meshes
-- Delete any `DFIntCSGLevelOfDetailSwitchingDistance` flags to correct mesh distortion.
+- Could be caused by a bunch of fflags, delete these to resolve the issue:
+```
+FIntTerrainArraySliceSize
+DFFlagDebugSkipMeshVoxelizer
+DFIntCSGLevelOfDetailSwitchingDistance
+DFIntCSGLevelOfDetailSwitchingDistanceL12
+DFIntCSGLevelOfDetailSwitchingDistanceL23
+DFIntCSGLevelOfDetailSwitchingDistanceL34
+```
 
  
 ## Gray Sky
