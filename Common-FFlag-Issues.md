@@ -35,7 +35,7 @@ If the problem persists, repeat the process by incrementing the value by 15-25 u
 
 
 ## **Frame Stutters**
-- Setting `DFIntMaxFrameBufferSize` to 4 can help with frame stutters, if set to under 4 then it will cause laggy animation.
+- Setting `DFIntMaxFrameBufferSize` to 4 can help with frame stutters, if set to under 4 then it will cause laggy animation. If it doesn't help, remove the fastflag entirely.
 
 
 ## Lighting Problems
@@ -71,7 +71,7 @@ DFIntCSGLevelOfDetailSwitchingDistanceL34
 **There are alot of stuff that could be the reason why this happens.**
 
 - **Too much FastFlags in your FFlag list**
-anything over 5kb can be issues for low end PC’s anything over 10kb can be an issue high end PC’s
+anything over 5kb can be issues for low end PC’s anything over 10kb can be an issue high end PC’s.
 
 - **Preloading FastFlags**
 Even though preloading is supposed to help you, it may cause issues with loading times. 
@@ -85,8 +85,46 @@ Network FastFlags can be a problem for some people.
 
 - set `FStringGetPlayerImageDefaultTimeout` to 1 to help load faster
 
-Explanation By Croom
+Explanation By Scroom
 
+## Quality Levels Not Changing 
+- Remove `DFIntDebugFRMQualityLevelOverride` to fix the problem, this flag caps what the level you set the value as.
+(e.g. setting the value as 1 will cap the quality/graphics level to 1)
+
+## Skybox turns black when moving your camera
+```{
+    "FFlagDebugSkyGray": "True",
+    "FIntCameraFarZPlane": "600"
+}```
+- Remove these fastflags to fix this issue.
+
+## Crashing in ROBLOX after the v671 update
+- Remove these fastflags.
+```DFIntRuntimeConcurrency    2147483647
+FFlagConvertDefaultObjectsMxBoostToRuntime    True
+FIntRuntimeMaxNumOfConditions    2500
+FIntRuntimeMaxNumOfLatches    2500
+FIntRuntimeMaxNumOfMutexes    2500
+FIntRuntimeMaxNumOfSchedulers    2500
+FIntRuntimeMaxNumOfSemaphores    2500
+FIntRuntimeMaxNumOfStrands    2500
+FIntRuntimeMaxNumOfThreads    2500
+FIntRuntimeWorkerStackSize    2147483647```
+- These values are much stabler on higher end PC's.
+
+## Everything on the screen is white or the sky is white
+-Remove `FFlagSkyUseRBGEEncoding` to fix this issue. This flag may give white sky in some games that support RBGE Encoding.
+
+## Game crashing when moving camera fast.
+- Try deleting this:
+
+`
+"DFIntPerformanceControlFrameTimeMax": "1",
+"DFIntPerformanceControlFrameTimeMaxUtility": "-1",
+"DFIntGraphicsOptimizationModeMaxFrameTimeTargetMs": "25"
+"FFlagMovePrerender": "True"
+"FFlagMovePrerenderV2": "True"
+`
 
 ## Capped fps even when you have it uncapped
 If you've set a framerate limit above 60 FPS in Roblox or Froststrap/Bloxstrap but are still capped at 60, here’s what to check:
@@ -100,4 +138,4 @@ Ensure you're plugged in. Then, check Windows power settings (search “Choose a
 - NVIDIA GPU users: check NVIDIA Control Panel
 Open Manage 3D Settings > look for Max Frame Rate and adjust or disable the cap.
 
-Explanation by Croom
+Explanation by Scroom
