@@ -103,7 +103,8 @@ Explanation By Scroom
 
 ## Crashing in ROBLOX after the v671 update
 - Remove these fastflags.
-```DFIntRuntimeConcurrency    2147483647
+```
+DFIntRuntimeConcurrency    2147483647
 FFlagConvertDefaultObjectsMxBoostToRuntime    True
 FIntRuntimeMaxNumOfConditions    2500
 FIntRuntimeMaxNumOfLatches    2500
@@ -112,7 +113,8 @@ FIntRuntimeMaxNumOfSchedulers    2500
 FIntRuntimeMaxNumOfSemaphores    2500
 FIntRuntimeMaxNumOfStrands    2500
 FIntRuntimeMaxNumOfThreads    2500
-FIntRuntimeWorkerStackSize    2147483647```
+FIntRuntimeWorkerStackSize    2147483647
+```
 - These values are much stabler on higher end PC's.
 
 ## Everything on the screen is white or the sky is white
