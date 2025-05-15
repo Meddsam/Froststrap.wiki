@@ -1,5 +1,5 @@
 # NOTE
-All explanations are primarily sourced from the Stoof server.
+All explanations are from Stoof server.
 
 # Recommended Buffering
 
