@@ -1,40 +1,35 @@
 # NOTE
-All the explanation is mostly from stoof server
-
+All explanations are primarily sourced from the Stoof server.
 
 # Recommended Buffering
 
 ### FIntRakNetResendBufferArrayLength  
 
-**Default Value: 512**  
+**Default Value:** 512  
 
-### Make the same Buffering with network settings  
+### Align Buffering with Network Settings  
 
-To achieve proper buffering  in Roblox, you need to ensure that the **FIntRakNetResendBufferArrayLength** value matches the buffering limit set by your system. This prevents overload of buffers
+To ensure proper buffering in Roblox, you must ensure that the **FIntRakNetResendBufferArrayLength** value matches your system's buffering limit. This alignment prevents buffer overload.
 
-### **Step 1: Checking Your System’s Buffering Capacity**  
+### **Step 1: Check Your System’s Buffering Capacity**  
 1. Open **Device Manager** (`Win + X` → `Device Manager`).  
 2. Expand **Network Adapters** and select your active adapter.  
-3. Click **Properties** → **Advanced** tab.  
-4. Locate **Receive Buffers** and note its value.  
+3. Click **Properties** and navigate to the **Advanced** tab.  
+4. Locate **Receive Buffers** and note the value displayed.  
 
-### **Step 2: Synchronizing with RakNet Resend Buffer**  
-- If `Receive Buffers = 512`, your system is already synchronized with `FIntRakNetResendBufferArrayLength = 512`, ensuring Recommened buffering.    
+### **Step 2: Synchronize with RakNet Resend Buffer**  
+- If `Receive Buffers = 512`, your system is synchronized with `FIntRakNetResendBufferArrayLength = 512`, ensuring recommended buffering.
 
-By ensuring that both values are properly aligned, buffering remains stable, preventing issues related to Overload [BufferBloat](https://en.wikipedia.org/wiki/Bufferbloat)
-, or Underload , or desynchronized resend handling in Roblox.  
+By ensuring that both values are properly aligned, buffering remains stable, preventing issues related to overload (BufferBloat), underload, or desynchronized resend handling in Roblox.  
 
-If you want a clear explanation of Buffer and RakNet. The links will be below
+For a clear explanation of Buffers and RakNet, please refer to the links below:
 
-RakNet Explanation https://github.com/facebookarchive/RakNet
-
-Buffering Explanation https://en.wikipedia.org/wiki/Data_buffer
+- RakNet Explanation https://github.com/facebookarchive/RakNet
+- Buffering Explanation https://en.wikipedia.org/wiki/Data_buffer
 
 Explanation by Flemish
 
-
 ![image](https://github.com/user-attachments/assets/cb896bf7-6daf-4df5-8387-a75c8b9d8f29)
-
 
 # Rendering Mode
 
@@ -45,14 +40,14 @@ Explanation by Flemish
 }
 ```
 
-**Vulkan (May cause crashing):**
+**Vulkan (may cause crashes):**
 ```json
 {
   "FFlagDebugGraphicsPreferVulkan": "True"
 }
 ```
 
-**DirectX 10 (May help with performance on older systems):**
+**DirectX 10 (may improve performance on older systems):**
 ```json
 {
   "FFlagDebugGraphicsPreferD3D11FL10": "True"
@@ -66,14 +61,14 @@ Explanation by Flemish
 }
 ```
 
-**Metal (For macOS only):**
+**Metal (for macOS only):**
 ```json
 {
   "FFlagDebugGraphicsPreferMetal": "True"
 }
 ```
 
-**Note:** You will NOT be able to do `alt + enter` while using Vulkan or OpenGL, you will also NOT be able to using ‘future/unified’ lightning on directx 10
+**Note:** You will NOT be able to use `alt + enter` while using Vulkan or OpenGL. Additionally, the 'future/unified' lighting feature will not be available on DirectX 10.
 
 Explanation by 5070
 
@@ -82,74 +77,70 @@ Explanation by 5070
 
 ### DFIntDebugFRMQualityLevelOverride
 
-this fastflag will cap your graphic settings at 1 (u can change the 1 to any other graphic level u want it to always be on) and to get the render distance issue solved u just go to settings, graphics, and put the bar to the highest one u can make it, after that ur render distance issue will be solved, only your render distance will be effected nothing else even your textures it wont be effected.
+This fast flag will cap your graphic settings at level 1 (you can change the 1 to any other graphic level you want it to always be set to). To resolve the render distance issue, go to Settings > Graphics, and adjust the slider to the highest setting available. After that, your render distance issue will be resolved; only your render distance will be affected, while other graphics settings, including textures, will remain unchanged.
 
 ![image](https://github.com/user-attachments/assets/42c6e5c9-c934-49da-a1f7-e511035b8262)
 
+*Explanation by EpikFailure*
 
-Explanation by EpikFailure
-
+---
 
 # Texture Skipping
 
 ### FIntDebugTextureManagerSkipMips
 
-This will lower the quality of every textures even custom textures like in roblox bedwars
+This setting will lower the quality of all textures, including custom textures, such as those in Roblox Bedwars. 
 
-Makes icons Blurry
+- 1: Good texture, but slightly blurry.
+- 2: Low quality textures.
+- 3-4: Grey textures with blurry icons.
+- 5-8: Grey textures, with some icons removed.
 
-1 good texture but a little blurry stuff
+The effect of these values may vary depending on your PC.
 
-2 low quality
+*Explanation by meddsam*
 
-3 - 4 grey texture and blurry icons
+---
 
-5-8 grey textures and removes some icons
-
-what the values do could change depending on your pc
-Explanation by meddsam
-
-
-# Disable full-screen title bar
+# Disable Full-Screen Title Bar
 
 ### FIntFullscreenTitleBarTriggerDelayMillis
 
-This will prevents the gray title bar that appears when in full screen and putting your cursor at the top from showing
+This setting prevents the gray title bar from appearing when in full screen and moving your cursor to the top.
 
 ![image](https://github.com/user-attachments/assets/d1ee8538-fdab-41bf-bad3-8bbb3ebb78e4)
 
-Explanation by meddsam
+*Explanation by meddsam*
 
 # Disable Telemetry
 
+In Roblox, telemetry refers to the automatic collection of data about how the game or platform is being used, which is then sent back to Roblox’s servers. This data can include aspects such as how long you play, which games you visit, performance information (like lag or crashes), and how certain features are utilized. Additionally, Roblox game developers can implement their own telemetry to better understand how players interact with their games.
 
+The primary goal of telemetry in Roblox is to enhance the overall experience. It enables both Roblox and game creators to identify bugs, optimize performance, and make informed decisions about future updates based on actual player behavior.
 
+When you disable telemetry, Roblox stops collecting and sending some of that usage data. This action can increase your privacy and reduce background network activity. However, it also means that Roblox may have a harder time detecting issues specific to your device or improving your experience. Game developers might also miss out on valuable insights that could assist them in fixing bugs or balancing gameplay.
 
-In Roblox, telemetry is the process of automatically collecting data about how the game or platform is being used and sending it back to Roblox’s servers. This data can include things like how long you play, which games you visit, performance information (like lag or crashes), and how certain features are used. Developers of Roblox games can also use their own telemetry to understand how players interact with their games.
-
-The goal of telemetry in Roblox is to help improve the overall experience. It allows both Roblox and game creators to detect bugs, optimize performance, and make better decisions about future updates based on how people actually play.
-
-When you disable telemetry, Roblox stops collecting and sending some of that usage data. This can increase your privacy and reduce background network activity. However, it also means Roblox may have a harder time detecting issues specific to your device or improving your experience. Game developers might also miss out on useful insights that could help them fix bugs or balance gameplay.
-
-Explanation by meddsam
+*Explanation by meddsam*
 
 # Reduce Lag Spikes
 
 ### DFIntBandwidthManagerDataSenderMaxWorkCatchupMs
 ### DataSenderMaxWorkCatchupMs
 
-Roblox’s network debug overlay (Shift+F3) breaks down outgoing traffic by category. “Out Data” represents application-level data (e.g. RemoteEvent traffic), and “Out Physics” is replication (automatic object/physics updates). The engine can throttle each stream if it exceeds the budget. (In this example, usage is low so throttle is 0%.) The DFIntBandwidthManagerApplicationDefaultBps (64000) flag sets the baseline for such throttling logic, ensuring one category (like game remotes) doesn’t starve out core replication. 
+Roblox’s network debug overlay (Shift+F3) categorizes outgoing traffic for easier understanding. “Out Data” represents application-level data (e.g., RemoteEvent traffic), while “Out Physics” concerns replication (automatic updates of objects and physics). The engine can throttle each stream if it exceeds the budget. For example, if usage is low, the throttle is at 0%.
 
-DFIntBandwidthManagerDataSenderMaxWorkCatchupMs (20)
+The DFIntBandwidthManagerApplicationDefaultBps (64000) flag establishes the baseline for this throttling logic, ensuring that one category (like game remotes) doesn’t hinder core replication.
 
-What it controls: 
-This setting determines the maximum “catch-up” interval (in milliseconds) that the network data sender is allowed to process in one go if it falls behind. In simpler terms, if the Roblox networking task (which sends updates to clients) gets delayed or lags for a bit, DataSenderMaxWorkCatchupMs caps how much backlog it will try to send when it resumes. It’s essentially a throttle on how much past-due network work can be done in one frame or cycle.
-This smooths out network output and prevents extreme spikes. Without such a limit, a large pause could result in a massive burst of packets as the server “catches up,” potentially saturating the bandwidth or causing a noticeable lag spike for players.
-Also if you set this to 0 prepare for your ping to shoot up
+**DFIntBandwidthManagerDataSenderMaxWorkCatchupMs (20)**
+
+**What it controls:**  
+This setting determines the maximum “catch-up” interval (measured in milliseconds) that the network data sender is permitted to process in one go if it falls behind. In simpler terms, if the Roblox networking task (responsible for sending updates to clients) experiences delays or lag, DataSenderMaxWorkCatchupMs caps the amount of backlog it attempts to send when it resumes operations. It serves as a throttle on how much delayed network work can be handled in a single frame or cycle.
+
+This feature smooths out network output and prevents extreme spikes. Without such a limit, a significant pause could lead to a substantial burst of packets as the server “catches up,” potentially saturating bandwidth or causing noticeable lag spikes for players. Additionally, setting this value to 0 may result in increased ping.
 
 ![image](https://github.com/user-attachments/assets/51481718-838d-4c3d-9340-37e5aed70e54)
 
-Explanation by DrPlaguenstein
+*Explanation by DrPlaguenstein*
 
 # Large Replicator
 
@@ -161,20 +152,20 @@ Explanation by DrPlaguenstein
 }
 ```
 
-these flags are part of roblox’s networking system and are used to help with sending and receiving large amounts of data between the client and server.
+These flags are part of Roblox’s networking system and are used to facilitate sending and receiving large amounts of data between the client and server.
 
 ## FFlagLargeReplicatorEnabled5
-turns on the whole system. it allows roblox to use something called the "large replicator," which is made to handle bigger data packets more efficiently. normally, if too much data is sent at once, it can cause issues, but this helps avoid that.
+This flag activates the entire system, enabling Roblox to utilize what is known as the "large replicator." This system is designed to efficiently handle larger data packets. When too much data is sent at once, it can cause issues, but this feature helps to prevent such problems.
 
 ## FFlagLargeReplicatorWrite3
-is used for sending data. when this is on, the system can write or send large packets without breaking them into tiny pieces. this is helpful for things like big game states or player data that needs to be synced.
+This flag is used for sending data. When activated, it allows the system to send large packets without breaking them into smaller fragments. This capability is particularly beneficial for synchronizing substantial game states or player data.
 
 ## FFlagLargeReplicatorRead3
-is for receiving data. it lets the client (or server) read and handle those large packets properly once they arrive.
+This flag pertains to receiving data. It enables the client (or server) to properly read and handle those large packets upon arrival.
 
-overall, these flags are useful when a game or feature needs to send or receive data that might be several kilobytes or more. they make sure the data goes through smoothly without breaking stuff or slowing things down.
+Overall, these flags are advantageous when a game or feature requires the transmission or reception of data that may be several kilobytes or larger. They ensure that the data flow remains smooth without causing disruptions or slowdowns.
 
-Explanation by Croom
+*Explanation by Croom*
 
 
 # RCore
