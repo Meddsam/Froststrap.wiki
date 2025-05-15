@@ -39,6 +39,8 @@ This will delete all the log an cache files caused by roblox and froststrap, you
 
 ![image](https://github.com/user-attachments/assets/5572b136-b3b1-4e6e-9b0d-96dbc2abae92)
 
+Feature by Fishstrap
+
 
 
 
