@@ -1,11 +1,12 @@
 **These wont work 100% of the time**
 
 ## Custom bootstrapper setup failed
-- Set the custom theme launcher version to 1.
+- if you launch roblox an get this error then go to appearance you should have launcher set to custom open bootstrapper editor then Set the custom theme launcher version to 1.
+
+![image](https://github.com/user-attachments/assets/c7786ec2-ad0f-42e3-b9f6-3ea9fb57a1bf)
 
 ![image](https://github.com/user-attachments/assets/1eae74e3-0a90-4a51-8108-09a865e5727f)
 
-![image](https://github.com/user-attachments/assets/c7786ec2-ad0f-42e3-b9f6-3ea9fb57a1bf)
 
 
 ## Connectivity issue
