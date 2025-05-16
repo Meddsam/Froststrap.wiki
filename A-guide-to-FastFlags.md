@@ -112,9 +112,9 @@ This setting prevents the gray title bar from appearing when in full screen and 
 
 *Explanation by meddsam*
 
-# Disable Telemetry
+# Telemetry
 
-In Roblox, telemetry refers to the automatic collection of data about how the game or platform is being used, which is then sent back to Roblox’s servers. This data can include aspects such as how long you play, which games you visit, performance information (like lag or crashes), and how certain features are utilized. Additionally, Roblox game developers can implement their own telemetry to better understand how players interact with their games.
+telemetry refers to the automatic collection of data about how the game or platform is being used, which is then sent back to Roblox’s servers. This data can include aspects such as how long you play, which games you visit, performance information (like lag or crashes), and how certain features are utilized. Additionally, Roblox game developers can implement their own telemetry to better understand how players interact with their games.
 
 The primary goal of telemetry in Roblox is to enhance the overall experience. It enables both Roblox and game creators to identify bugs, optimize performance, and make informed decisions about future updates based on actual player behavior.
 
