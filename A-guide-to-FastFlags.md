@@ -165,7 +165,7 @@ This flag pertains to receiving data. It enables the client (or server) to prope
 
 Overall, these flags are advantageous when a game or feature requires the transmission or reception of data that may be several kilobytes or larger. They ensure that the data flow remains smooth without causing disruptions or slowdowns.
 
-*Explanation by Croom*
+*Explanation by Scroom*
 
 
 # RCore
