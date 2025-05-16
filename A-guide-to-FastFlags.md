@@ -114,7 +114,7 @@ This setting prevents the gray title bar from appearing when in full screen and 
 
 # Telemetry
 
-telemetry refers to the automatic collection of data about how the game or platform is being used, which is then sent back to Roblox’s servers. This data can include aspects such as how long you play, which games you visit, performance information (like lag or crashes), and how certain features are utilized. Additionally, Roblox game developers can implement their own telemetry to better understand how players interact with their games.
+Telemetry refers to the automatic collection of data about how the game or platform is being used, which is then sent back to Roblox’s servers. This data can include aspects such as how long you play, which games you visit, performance information (like lag or crashes), and how certain features are utilized. Additionally, Roblox game developers can implement their own telemetry to better understand how players interact with their games.
 
 The primary goal of telemetry in Roblox is to enhance the overall experience. It enables both Roblox and game creators to identify bugs, optimize performance, and make informed decisions about future updates based on actual player behavior.
 
@@ -178,11 +178,11 @@ It handles everything that makes the game "work": game logic, physics, rendering
 
 ## RCC (Roblox Client Core):
 
-It is the client-side component of the Roblox Core Engine, and the internal systems for processing the code.
+It is the client-side component of the Roblox Core Engine and the internal systems that process the code.
 
 This typically relates to the systems and logic that run on the player's device (computer, phone, tablet, or console).
 
-It includes the client-side parts of the engine, including physics simulation, rendering the world, and running the game code written by the user. In other words, the RCC is the part of the core engine the player uses.
+It includes the client-side parts of the engine, including physics simulation, rendering the world, and running the game code written by the user. In other words, the RCC is the part of the core engine that the player uses.
 
 ```json
 {  
@@ -198,9 +198,9 @@ It includes the client-side parts of the engine, including physics simulation, r
 
 Explanation by Scroom
 
-# No Payload Limit
+# Payload Limit
 
-In Roblox, "payload" refers to the actual data sent over the network, like player movements, game events, or chat messages. To maintain performance and prevent lag or abuse, Roblox sets limits on how much data can be sent at once. These are called payload limits.
+In Roblox, "payload" refers to the actual data sent over the network, such as player movements, game events, or chat messages. To maintain performance and prevent lag or abuse, Roblox sets payload limits.
 
 Disabling the payload limit allows more data to be sent without restriction. This can be useful for testing or advanced use cases, but it also increases the risk of lag, crashes, or network issues, especially in multiplayer games. For most players, it’s best to leave this setting as-is unless there's a specific reason to change it.
 
