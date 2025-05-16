@@ -73,7 +73,7 @@ Explanation by Flemish
 Explanation by 5070
 
 
-# Override Graphic Level
+# Override Graphic Quality
 
 ### DFIntDebugFRMQualityLevelOverride
 
