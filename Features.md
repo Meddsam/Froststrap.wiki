@@ -1,20 +1,20 @@
 # Message Logs and Player Logs
 
-These features could be accessed in the system tray
+These features could be accessed in the system tray.
 
-![image](https://github.com/user-attachments/assets/3b463f38-c436-4abf-bf92-cdc15ae46460)
+![image](https://github.com/user-attachments/assets/91c05990-03b5-4f0c-9f8b-b6170737207f)
 
 ### Player logs
 
 It will show you the people **joining/leaving** and people **inside the server**
 
-![image](https://github.com/user-attachments/assets/17047bd2-f643-4f8d-a2ff-ad2202b8bb05)
+![image](https://github.com/user-attachments/assets/6f9db795-0242-4f77-9fc3-91890ae01d8b)
 
 ### Message Logs
 
-It will show you every single message being sent to the server
+It will show you every single message being sent to the server.
 
-![image](https://github.com/user-attachments/assets/3c7ae230-4dea-4db8-85bb-d74cc31b5722)
+![image](https://github.com/user-attachments/assets/748c7c2c-b76c-44ec-ade8-7d5662a9d627)
 
 *Feature Made by Fishstrap.*
 
@@ -23,21 +23,20 @@ It will show you every single message being sent to the server
 
 This will fix errors caused by multi-instance launching, like error code 773
 
-![image](https://github.com/user-attachments/assets/a4827181-d787-4ed4-9f44-943eaeaecd61)
+![image](https://github.com/user-attachments/assets/930ce4b6-6207-49cf-be11-1400ef0ba847)
 
 
 # Multi-Instance Launching
 
 Allows you to run multiple Roblox accounts at once
 
-![image](https://github.com/user-attachments/assets/99c991b1-49b9-4d7b-9afa-1149bb013331)
-
+![image](https://github.com/user-attachments/assets/672671fc-4973-4b91-8a9d-6b2a0d6224f1)
 
 # Cleaner
 
 This will delete all the log and cache files caused by Roblox and FrostStrap, You can select how often it will delete
 
-![image](https://github.com/user-attachments/assets/5572b136-b3b1-4e6e-9b0d-96dbc2abae92)
+![image](https://github.com/user-attachments/assets/481bddc5-347f-45b3-b4ee-14cf41bc4141)
 
 *Feature by Fishstrap.*
 
@@ -50,12 +49,24 @@ Obtain custom theme launchers from the BloxStrap [Discord Server](https://discor
 
 You can **edit** a custom launcher by clicking the "Edit" button.
 
-![image](https://github.com/user-attachments/assets/27bc51ad-b0f2-457e-81a6-8e3f419fff3f)
-![image](https://github.com/user-attachments/assets/ac00db5f-2e00-45a3-b57d-736b177adb88)
-![image](https://github.com/user-attachments/assets/111b0997-f0cc-42b4-80a9-c471e156f707)
+![image](https://github.com/user-attachments/assets/c81b052a-4c79-4f13-be04-c0d704f77ecc)
+
+![image](https://github.com/user-attachments/assets/9c19c857-b474-4950-9f60-eb3383a6f9a1)
+
+![image](https://github.com/user-attachments/assets/8f9c489f-894f-41d7-9914-c7c965fe4d8b)
 
 
+# Built-In Lists
 
+You can use the already built-in list in Froststrap via the profile button in the fast flag editor.
 
+![image](https://github.com/user-attachments/assets/d6db9e45-d22e-4971-9bae-541f6652a8c1)
 
+# Preset Flag Viewer
+
+Find out which flags can be turned on in the fastflag settings
+
+Checkmark means it can be enabled in settings, Crossmark means it cannot be enabled in settings.
+
+![image](https://github.com/user-attachments/assets/a000ddb7-08ca-4aff-8bc8-0c5e60d95db7)
 
