@@ -1,5 +1,5 @@
 # NOTE
-All explanations are from Stoof server.
+All explanations are from the Stoof server.
 
 # Recommended Buffering
 
@@ -9,7 +9,7 @@ All explanations are from Stoof server.
 
 ### Align Buffering with Network Settings  
 
-To ensure proper buffering in Roblox, you must ensure that the **FIntRakNetResendBufferArrayLength** value matches your system's buffering limit. This alignment prevents buffer overload.
+To ensure proper buffering in Roblox, the **FIntRakNetResendBufferArrayLength** value must match your system's buffering limit. This alignment prevents buffer overload.
 
 ### **Step 1: Check Your System’s Buffering Capacity**  
 1. Open **Device Manager** (`Win + X` → `Device Manager`).  
@@ -29,7 +29,7 @@ For a clear explanation of Buffers and RakNet, please refer to the links below:
 
 Explanation by Flemish
 
-![image](https://github.com/user-attachments/assets/cb896bf7-6daf-4df5-8387-a75c8b9d8f29)
+![image](https://github.com/user-attachments/assets/48708c46-6961-487a-9102-b1dd58f3a746)
 
 # Rendering Mode
 
@@ -40,7 +40,7 @@ Explanation by Flemish
 }
 ```
 
-**Vulkan (may cause crashes):**
+**Vulkan (may cause crashes if your GPU isn't in this [list](https://vulkan.gpuinfo.org/)):**
 ```json
 {
   "FFlagDebugGraphicsPreferVulkan": "True"
@@ -72,14 +72,15 @@ Explanation by Flemish
 
 Explanation by 5070
 
+---
 
 # Override Graphic Quality
 
 ### DFIntDebugFRMQualityLevelOverride
 
-This fast flag will cap your graphic settings at level 1 (you can change the 1 to any other graphic level you want it to always be set to). To resolve the render distance issue, go to Settings > Graphics, and adjust the slider to the highest setting available. After that, your render distance issue will be resolved; only your render distance will be affected, while other graphics settings, including textures, will remain unchanged.
+This fast flag will cap your graphic settings at level 1 (you can change the 1 to any other graphic level you want it to be set to). To resolve the render distance issue, go to Settings > Graphics, and adjust the slider to the highest setting available. After that, your render distance issue will be resolved; only your render distance will be affected, while other graphics settings, including textures, will remain unchanged.
 
-![image](https://github.com/user-attachments/assets/42c6e5c9-c934-49da-a1f7-e511035b8262)
+![image](https://github.com/user-attachments/assets/66953f4a-db4f-45be-8c78-15025a0cf8ef)
 
 *Explanation by EpikFailure*
 
@@ -89,10 +90,10 @@ This fast flag will cap your graphic settings at level 1 (you can change the 1 t
 
 ### FIntDebugTextureManagerSkipMips
 
-This setting will lower the quality of all textures, including custom textures, such as those in Roblox Bedwars. 
+This setting lowers the quality of all textures, including custom textures such as those in Roblox Bedwars. 
 
 - 1: Good texture, but slightly blurry.
-- 2: Low quality textures.
+- 2: Low-quality textures.
 - 3-4: Grey textures with blurry icons.
 - 5-8: Grey textures, with some icons removed.
 
@@ -108,9 +109,19 @@ The effect of these values may vary depending on your PC.
 
 This setting prevents the gray title bar from appearing when in full screen and moving your cursor to the top.
 
-![image](https://github.com/user-attachments/assets/d1ee8538-fdab-41bf-bad3-8bbb3ebb78e4)
+![image](https://github.com/user-attachments/assets/82963b02-31a3-4207-a573-5b098098cc20)
 
 *Explanation by meddsam*
+
+---
+
+# Low Poly Meshes
+
+Low-poly meshes are 3D models made with fewer polygons (shapes like triangles). Because they have less detail, they use less memory and are faster to load and render, which helps improve performance, especially on lower-end devices.
+
+![image](https://github.com/user-attachments/assets/0b822981-8a54-44c5-9de1-42100cc809b7)
+
+---
 
 # Telemetry
 
@@ -121,6 +132,8 @@ The primary goal of telemetry in Roblox is to enhance the overall experience. It
 When you disable telemetry, Roblox stops collecting and sending some of that usage data. This action can increase your privacy and reduce background network activity. However, it also means that Roblox may have a harder time detecting issues specific to your device or improving your experience. Game developers might also miss out on valuable insights that could assist them in fixing bugs or balancing gameplay.
 
 *Explanation by meddsam*
+
+---
 
 # Reduce Lag Spikes
 
@@ -138,9 +151,11 @@ This setting determines the maximum “catch-up” interval (measured in millise
 
 This feature smooths out network output and prevents extreme spikes. Without such a limit, a significant pause could lead to a substantial burst of packets as the server “catches up,” potentially saturating bandwidth or causing noticeable lag spikes for players. Additionally, setting this value to 0 may result in increased ping.
 
-![image](https://github.com/user-attachments/assets/51481718-838d-4c3d-9340-37e5aed70e54)
+![image](https://github.com/user-attachments/assets/bcf4e71d-9c3c-4bf4-bcff-f39ff59616e4)
 
-*Explanation by DrPlaguenstein*
+*Explanation by Dr. Plaguenstein*
+
+---
 
 # Large Replicator
 
@@ -167,6 +182,7 @@ Overall, these flags are advantageous when a game or feature requires the transm
 
 *Explanation by Scroom*
 
+---
 
 # RCore
 
@@ -198,6 +214,8 @@ It includes the client-side parts of the engine, including physics simulation, r
 
 Explanation by Scroom
 
+---
+
 # Payload Limit
 
 In Roblox, "payload" refers to the actual data sent over the network, such as player movements, game events, or chat messages. To maintain performance and prevent lag or abuse, Roblox sets payload limits.
@@ -205,3 +223,31 @@ In Roblox, "payload" refers to the actual data sent over the network, such as pl
 Disabling the payload limit allows more data to be sent without restriction. This can be useful for testing or advanced use cases, but it also increases the risk of lag, crashes, or network issues, especially in multiplayer games. For most players, it’s best to leave this setting as-is unless there's a specific reason to change it.
 
 Explanation by meddsam
+
+---
+
+# Bypass Vulkan Requirement
+
+### FStringVulkanBuggyRenderpassList2
+
+Offers a compatibility workaround for systems with faulty or unsupported Vulkan drivers by circumventing standard Vulkan GPU requirements. This solution is primarily intended for debugging or operating on non-compliant hardware and may lead to visual glitches or unstable performance.
+
+---
+
+# Light Culling
+
+### FFlagDebugForceFSMCPULightCulling
+### FFlagFastGPULightCulling3
+
+This feature helps the system decide which lights should affect objects in the scene, using the CPU or GPU. By skipping lights that don’t need to be rendered, it makes things run faster and allows more complex scenes to be handled efficiently, which could lead to input lag
+
+---
+
+# BGRA Support
+
+### FFlagD3D11SupportBGRA
+
+Enabling BGRA support lets the system use a color format where the color channels are arranged as Blue, Green, Red, and Alpha. This format can improve performance or compatibility with certain GPUs and rendering APIs.
+
+---
+
