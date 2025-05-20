@@ -1,5 +1,29 @@
 **This wont always resolve your problems**
 
+# Fixes
+
+- **[Gray Avatars](https://github.com/Meddsam/Froststrap/wiki/Common-FFlag-Issues#gray-avatars)**
+
+- **[Blurry Icons/Textures](https://github.com/Meddsam/Froststrap/wiki/Common-FFlag-Issues/_edit#blurry-iconstextures)**
+
+- **[Laggy Animation](https://github.com/Meddsam/Froststrap/wiki/Common-FFlag-Issues#laggy-animations)**
+
+- **[Frame Stutters](https://github.com/Meddsam/Froststrap/wiki/Common-FFlag-Issues#frame-stutters)**
+
+- **[Lighting Problems](https://github.com/Meddsam/Froststrap/wiki/Common-FFlag-Issues#lighting-problems)**
+
+- **[Bugged Meshes](https://github.com/Meddsam/Froststrap/wiki/Common-FFlag-Issues#weird-meshes)**
+
+- **[Gray Sky](https://github.com/Meddsam/Froststrap/wiki/Common-FFlag-Issues#gray-sky)**
+
+- **[]()**
+
+- **[]()**
+
+- **[]()**
+
+- **[]()**
+
 
 ## **Gray Avatars**
 - This issue is caused by `DFintTextureCompositerActiveJobs` deleting it will help fix the issue
