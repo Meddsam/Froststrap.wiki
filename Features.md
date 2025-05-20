@@ -70,3 +70,17 @@ Checkmark means it can be enabled in settings, Crossmark means it cannot be enab
 
 ![image](https://github.com/user-attachments/assets/a000ddb7-08ca-4aff-8bc8-0c5e60d95db7)
 
+# Disable Hardware Acceleration
+
+Enabling this feature in settings will lower memory usage by Froststrap (Not Roblox) to help spend more memory on Roblox
+
+![image](https://github.com/user-attachments/assets/ffd4d691-0e22-460e-a358-960d122d5c07)
+
+
+# Better Suggestion box
+
+Updated the suggestion box in the fastflag editor to have animation, made the suggestion in bold text, and made it so that you can click on the suggestion to search for it automatically
+
+![image](https://github.com/user-attachments/assets/a73e0b47-1785-4c34-b5f4-e598803ecc34)
+
+
