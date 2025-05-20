@@ -1,4 +1,4 @@
-**This wont always resolve your problems**
+**This won't always resolve your problems**
 
 # Fixes
 
@@ -16,17 +16,27 @@
 
 - **[Gray Sky](https://github.com/Meddsam/Froststrap/wiki/Common-FFlag-Issues#gray-sky)**
 
-- **[]()**
+- **[Black Textures](https://github.com/Meddsam/Froststrap/wiki/Common-FFlag-Issues#black-textures)**
 
-- **[]()**
+- **[Rainbow Colored Ui/Textures](https://github.com/Meddsam/Froststrap/wiki/Common-FFlag-Issues#rainbow-colored-uigraphics)**
 
-- **[]()**
+- **[Loadding Issue](https://github.com/Meddsam/Froststrap/wiki/Common-FFlag-Issues#loadding-issue)**
 
-- **[]()**
+- **[Quality levels not changing](https://github.com/Meddsam/Froststrap/wiki/Common-FFlag-Issues#quality-levels-not-changing)**
+
+- **[Black Skybox when turning camera](https://github.com/Meddsam/Froststrap/wiki/Common-FFlag-Issues#skybox-turns-black-when-moving-your-camera)**
+
+- **[Crashing in ROBLOX after the v671 update](https://github.com/Meddsam/Froststrap/wiki/Common-FFlag-Issues#crashing-in-roblox-after-the-v671-update)**
+
+- **[Everything on the screen is white or the sky is white](https://github.com/Meddsam/Froststrap/wiki/Common-FFlag-Issues#everything-on-the-screen-is-white-or-the-sky-is-white)**
+
+- **[Game crashing when moving camera fast](https://github.com/Meddsam/Froststrap/wiki/Common-FFlag-Issues#game-crashing-when-moving-camera-fast)**
+
+- **[Capped fps even when you have it uncapped](https://github.com/Meddsam/Froststrap/wiki/Common-FFlag-Issues#capped-fps-even-when-you-have-it-uncapped)**
 
 
 ## **Gray Avatars**
-- This issue is caused by `DFintTextureCompositerActiveJobs` deleting it will help fix the issue
+- This issue is caused by `DFintTextureCompositerActiveJobs`, deleting it will help fix the issue
 
 
 ## **Blurry Icons/textures**
