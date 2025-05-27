@@ -251,3 +251,30 @@ Enabling BGRA support lets the system use a color format where the color channel
 
 ---
 
+# Maquette Frames Before Shown
+
+**```FIntMaquettesFrameRateBufferPercentage: 0, 10 (default), or 100```**  
+
+> Determines how much extra time Roblox will add between making frames.
+
+**0** = _no buffer_ reduced input delay but might stutter
+**10** = _default_ best smooth balance 
+**100** = _big buffer_ good for slower PCs, but input may feel slower
+
+ **Buffer** = extra time to get each frame done
+ -# _(similar to `DFIntMaxFrameBufferSize`)_
+
+__Less buffer__ = faster input feel but may stutter
+__More buffer__ = smoother frames but may feel slightly delayed
+
+Works alongside `FrameBufferSize`. Both flags help one another.
+**"Maquette"** typically refers to a rough model or layout used to communicate the design before it is fully developed.
+
+*This FFlag is similar to **`DFIntMaxFrameBufferSize`**, but instead of storing frames, this fastflag helps **`CREATE`** the frame before it is shown.*
+
+ **`FIntMaquettesFrameRateBufferPercentage`** can directly improve **`DFIntMaxFrameBufferSize`** somehow.
+
+*Explanation by Dr. Plaguenstein / Scroom*
+
+---
+
