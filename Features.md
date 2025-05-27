@@ -18,14 +18,6 @@ It will show you every single message being sent to the server.
 
 *Feature Made by Fishstrap.*
 
-
-# Allow Cross-game Teleportation
-
-This will fix errors caused by multi-instance launching, like error code 773
-
-![image](https://github.com/user-attachments/assets/930ce4b6-6207-49cf-be11-1400ef0ba847)
-
-
 # Multi-Instance Launching
 
 Allows you to run multiple Roblox accounts at once
