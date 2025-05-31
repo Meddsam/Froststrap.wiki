@@ -69,10 +69,22 @@ Enabling this feature in settings will lower memory usage by Froststrap (Not Rob
 ![image](https://github.com/user-attachments/assets/ffd4d691-0e22-460e-a358-960d122d5c07)
 
 
-# Better Suggestion box
+# Advanced Suggestion Box
 
-Updated the suggestion box in the fastflag editor to have animation, made the suggestion in bold text, and made it so that you can click on the suggestion to search for it automatically
+An advanced suggestion box helps you find the flag you're searching for. Click the suggested flag to search for it instantly
 
 ![image](https://github.com/user-attachments/assets/a73e0b47-1785-4c34-b5f4-e598803ecc34)
 
 
+# Custom Mods Page
+
+Download mods and launchers straight from the app
+
+![image](https://github.com/user-attachments/assets/554e1162-0e70-43c1-8877-0008308c9241)
+
+
+# Advanced FastFlag Editor Settings
+
+Toggle features that would help you.
+
+![image](https://github.com/user-attachments/assets/547acb83-8435-45e0-9375-28e69b036192)
