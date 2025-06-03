@@ -1,20 +1,20 @@
-# Message Logs and Player Logs
+# Log Menu
 
-These features could be accessed in the system tray.
+This feature could be accessed in the system tray.
 
-![image](https://github.com/user-attachments/assets/91c05990-03b5-4f0c-9f8b-b6170737207f)
+![image](https://github.com/user-attachments/assets/5fd3e282-5d8b-4e46-b034-da3ae13b6173)
 
 ### Player logs
 
 It will show you the people **joining/leaving** and people **inside the server**
 
-![image](https://github.com/user-attachments/assets/6f9db795-0242-4f77-9fc3-91890ae01d8b)
+![image](https://github.com/user-attachments/assets/aaf40c71-011f-4cc7-8354-4631f12dd0f8)
 
 ### Message Logs
 
 It will show you every single message being sent to the server.
 
-![image](https://github.com/user-attachments/assets/748c7c2c-b76c-44ec-ade8-7d5662a9d627)
+![image](https://github.com/user-attachments/assets/02ed6967-c88e-4ef7-9ce6-55e4931880d9)
 
 *Feature Made by Fishstrap.*
 
