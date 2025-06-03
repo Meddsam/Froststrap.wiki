@@ -7,3 +7,4 @@ Froststrap is designed to provide a smooth, reliable, and powerful experience fo
 - Common Bootstrapper Issues [(→)](https://github.com/Meddsam/Froststrap/wiki/Bootstrapper-Common-Issues)
 - Common FFlag Issues [(→)](https://github.com/Meddsam/Froststrap/wiki/Common-FFlag-Issues)
 - Features [(→)](https://github.com/Meddsam/Froststrap/wiki/Features)
+- Advanced FastFlag Editor Settings [(→)](https://github.com/Meddsam/Froststrap/wiki/Advanced-FastFlag-Editor-Settings)
