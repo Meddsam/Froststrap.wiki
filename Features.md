@@ -1,4 +1,4 @@
-# Log Menu
+# Logs Menu
 
 This feature could be accessed in the system tray.
 
